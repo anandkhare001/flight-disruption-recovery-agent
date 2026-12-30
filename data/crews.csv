@@ -1,0 +1,16 @@
+crew,type_rating,base,role,report_or_available_from
+A1,A320,DEL,rostered,2027-01-15 06:15
+A2,A320,DEL,rostered,2027-01-15 17:05
+B1,A320,DEL,rostered,2027-01-15 06:25
+B2,A320,DEL,rostered,2027-01-15 17:05
+C1,A320,DEL,rostered,2027-01-15 06:35
+C2,A320,DEL,rostered,2027-01-15 16:35
+D1,A320,DEL,rostered,2027-01-15 06:45
+D2,A320,DEL,rostered,2027-01-15 16:35
+E1,ATR72,DEL,rostered,2027-01-15 06:05
+E2,ATR72,DEL,rostered,2027-01-15 12:35
+F1,ATR72,DEL,rostered,2027-01-15 06:20
+F2,ATR72,DEL,rostered,2027-01-15 13:00
+SB1,A320,DEL,standby,2027-01-15 09:00
+SB2,A320,DEL,standby,2027-01-15 14:00
+SB3,ATR72,DEL,standby,2027-01-15 10:00

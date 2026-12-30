@@ -1,0 +1,8 @@
+aircraft,type,seats,start_airport,role
+VT-XYA,A320,180,DEL,in service
+VT-XYB,A320,180,DEL,in service
+VT-XYC,A320,180,DEL,in service
+VT-XYD,A320,180,DEL,in service
+VT-XYE,ATR72,70,DEL,in service
+VT-XYF,ATR72,70,DEL,in service
+VT-XYG,A320,180,DEL,spare
